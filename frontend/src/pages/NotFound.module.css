@@ -1,0 +1,34 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.title {
+  font-size: 72px;
+  margin: 0;
+  color: #ff4d4f;
+}
+
+.message {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.link {
+  padding: 10px 20px;
+  background-color: #1890ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.link:hover {
+  background-color: #40a9ff;
+}

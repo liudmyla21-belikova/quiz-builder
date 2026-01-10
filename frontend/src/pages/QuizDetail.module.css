@@ -1,0 +1,64 @@
+.container {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.questionCard {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.questionText {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.questionType {
+  font-size: 12px;
+  font-weight: bold;
+  color: #007bff;
+  margin-bottom: 8px;
+  display: inline-block;
+  padding: 2px 6px;
+  border: 1px solid #007bff;
+  border-radius: 4px;
+}
+
+.optionList {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-top: 5px;
+}
+
+.optionItem {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.input {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  padding: 8px;
+  margin-top: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.boolean,
+.checkbox {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

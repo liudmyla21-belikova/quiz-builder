@@ -1,0 +1,16 @@
+.nav {
+  padding: 10px;
+  background-color: #f0f0f0;
+  margin-bottom: 20px;
+}
+
+.navLink {
+  margin-right: 10px;
+  text-decoration: none;
+  color: #1890ff;
+  font-weight: 500;
+}
+
+.navLink:hover {
+  text-decoration: underline;
+}

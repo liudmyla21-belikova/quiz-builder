@@ -1,0 +1,85 @@
+.container {
+  border: 1px solid #ccc;
+  padding: 24px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px; /* Відступ від заголовка до полів вводу */
+}
+
+.removeButton {
+  padding: 6px 14px;
+  background-color: #fff;
+  border: 1px solid #ff4d4f;
+  color: #ff4d4f;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.removeButton:hover {
+  background-color: #fff2f0;
+  border-color: #ff7875;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 5px; /* Простір для тексту помилки */
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.field {
+  margin-bottom: 20px; /* Відступ між блоками (Text -> Type) */
+}
+
+.error {
+  color: #ff4d4f;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.optionRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.removeOptionBtn {
+  padding: 5px 10px;
+  background: #eee;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.addOption {
+  display: block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background-color: #f0f2f5;
+  border: 1px solid #d9d9d9;
+  color: #555;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}

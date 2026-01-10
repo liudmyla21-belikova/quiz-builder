@@ -1,0 +1,31 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+// Модель для самого квізу
+model Quiz {
+  id        Int        @id @default(autoincrement())
+  title     String
+  questions Question[] // Зв'язок "один до багатьох"
+  createdAt DateTime   @default(now())
+}
+
+// Модель для запитань
+model Question {
+  id      Int      @id @default(autoincrement())
+  type    String   // 'BOOLEAN', 'INPUT', або 'CHECKBOX'
+  text    String
+  
+  // Поле для варіантів відповідей (використовується для CHECKBOX)
+  // У SQLite немає типу Array, тому зберігаємо як рядок (JSON string)
+  options String?  
+
+  // Зв'язок з моделлю Quiz
+  quiz    Quiz     @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  quizId  Int
+}

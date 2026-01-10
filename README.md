@@ -44,7 +44,7 @@ quiz-builder/
 ### 1️⃣ Clone the Project
 
 ```bash
-git clone <https://github.com/liudmyla21-belikoval>
+git clone <[https://github.com/liudmyla21-belikova/quiz-builder.git]>
 cd quiz-builder
 ```
 
